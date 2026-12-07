@@ -19,3 +19,7 @@ deno install --global npm:@hazae41/turbo --name turbo
 ```bash
 turbo http://localhost:8080
 ```
+
+```bash
+turbo https://sin0.brume.tech
+```
