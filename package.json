@@ -1,7 +1,7 @@
 {
   "type": "module",
   "name": "@hazae41/turbo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Command-line tools for Turbine",
   "repository": "github:hazae41/turbo",
   "author": "hazae41",
