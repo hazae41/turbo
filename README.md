@@ -1,4 +1,4 @@
-# Turbine
+# Turbo
 
 Command-line tools for [Turbine](https://github.com/hazae41/turbine)
 
