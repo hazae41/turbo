@@ -66,8 +66,8 @@ export async function use(server: Endpoint, wallet: Nullable<Wallet>, module: st
         continue
       }
 
-      console.log("- Call method: call <method> <...params>")
-      console.log("- Call method with Ed25519 session: sign <method> <...params>")
+      console.log("- Call method: c/call <method> <...params>")
+      console.log("- Call method with Ed25519 session: s/sign <method> <...params>")
 
       continue
     } catch (e: unknown) {
