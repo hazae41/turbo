@@ -112,6 +112,8 @@ export async function run(server: Endpoint) {
 
         const module = await server.create(file, parse(params))
 
+        console.log(module)
+
         await use(server, wallet, module)
 
         continue
