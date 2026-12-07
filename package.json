@@ -22,7 +22,7 @@
     }
   },
   "dependencies": {
-    "@hazae41/base58": "^2.0.1",
+    "@hazae41/base58": "^2.0.2",
     "@hazae41/jsonrpc": "^1.2.1",
     "@hazae41/latrine": "^2.1.8",
     "@hazae41/visage": "^1.0.3",

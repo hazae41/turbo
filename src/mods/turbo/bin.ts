@@ -43,7 +43,7 @@ export async function use(server: Endpoint, wallet: Nullable<Wallet>, module: st
         const namespaces = wallet.stl.namespaces as any
 
         const pubkeyAsB58 = namespaces.solana.accounts[0].split(":").at(-1)
-        const pubkeyAsRaw = base58.decode(pubkeyAsB58) as Uint8Array<ArrayBuffer>
+        const pubkeyAsRaw = base58.decode(pubkeyAsB58)
 
         const nonce = await server.execute<bigint>(ed25519, "nonce", [pubkeyAsRaw])
 
@@ -55,7 +55,7 @@ export async function use(server: Endpoint, wallet: Nullable<Wallet>, module: st
         const response = await wallet.wcs.request<{ signature: string }>({ chainId: "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp", request })
 
         const signatureAsB58 = response.signature
-        const signatureAsRaw = base58.decode(signatureAsB58) as Uint8Array<ArrayBuffer>
+        const signatureAsRaw = base58.decode(signatureAsB58)
 
         const result = await server.execute(ed25519, "call", [module, method, parse(params), pubkeyAsRaw, signatureAsRaw])
 
