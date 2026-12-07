@@ -40,7 +40,7 @@ export async function use(server: Endpoint, wallet: Nullable<Wallet>, module: st
 
         const uuid = await server.whoami()
 
-        const ed25519 = "df4ef0e0ca821f14489e28a14e6b0cf137afce9e1b078e4d02ed1e9029f5ff41"
+        const ed25519 = "5681a1a7f5bb46d55a9b35732979ed89babcf94f48386729f24f0ca66249f45f"
 
         const namespaces = wallet.stl.namespaces as any
 
