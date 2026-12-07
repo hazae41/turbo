@@ -8,6 +8,12 @@ deno install --global npm:@hazae41/turbo --name turbo
 
 [**📦 NPM**](https://www.npmjs.com/package/@hazae41/turbo)
 
+## Features
+
+- Deploy and call modules
+- Connect your Solana wallet
+- Sign Ed25519 transactions
+
 ## Usage
 
 ```bash
