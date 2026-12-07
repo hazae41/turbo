@@ -17,6 +17,8 @@ export async function use(server: Endpoint, wallet: Nullable<Wallet>, module: st
 
       const [command, ...args] = input.trim().split(" ")
 
+      if (!command)
+        continue
       if (command === "exit")
         break
 
@@ -86,6 +88,8 @@ export async function run(server: Endpoint) {
 
       const [command, ...args] = input.trim().split(" ")
 
+      if (!command)
+        continue
       if (command === "exit")
         break
 
