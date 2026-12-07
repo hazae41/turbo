@@ -1,0 +1,12 @@
+{
+  "imports": {
+    "@/": "./src/"
+  },
+  "compilerOptions": {
+    "lib": [
+      "dom",
+      "es2024",
+      "deno.ns"
+    ]
+  }
+}
