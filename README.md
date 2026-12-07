@@ -3,7 +3,7 @@
 Command-line tools for [Turbine](https://github.com/hazae41/turbine)
 
 ```bash
-deno install --global npm:@hazae41/turbo --name turbo
+deno install -A --global npm:@hazae41/turbo --name turbo
 ```
 
 [**📦 NPM**](https://www.npmjs.com/package/@hazae41/turbo)
